@@ -21,7 +21,7 @@
 <main class="page">
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: November 1, 2026</p>
+    <p class="last-updated">Last updated: December 25, 2026</p>
 
     <h2>The short version</h2>
     <ul>
@@ -44,7 +44,7 @@
     <p>
       Generated responses are stored on your device in a SwiftData store, and — if you are signed in
       to iCloud — mirrored to your own private iCloud database (see section 3). You can delete
-      entries from History at any time.
+      entries from History at any time (if the app is blocked for age, see section 6).
     </p>
 
     <h2>1a. Cloud generation (Vent / Feral, Roommate group)</h2>
@@ -124,7 +124,8 @@
     <p>RoastMate AI integrates no analytics SDK and no advertising SDK. For the cloud paths (Vent / Feral and, in the Simplified Chinese app, the Roommate group), the request is proxied through Cloudflare (our Worker host) and forwarded to a third-party LLM inference provider (currently OpenRouter, which passes it to a hosting provider for the selected model). The Worker's operational logs, which contain no text and no identifiers (see 1a), go to Datadog. Apple's iCloud (CloudKit) is used automatically whenever you are signed in to iCloud, to sync your data to your own private iCloud database (see section 3). No other third parties are involved.</p>
 
     <h2>6. Children</h2>
-    <p>RoastMate AI is rated 17+/18+ (IARC) for mature humor and sarcasm. It is not intended for children under 17.</p>
+    <p>RoastMate AI is rated 18+ for mature humor and sarcasm. It is not intended for anyone under 18.</p>
+    <p><strong>Age range.</strong> From version 1.9.2, on iOS 26, iPadOS 26 or macOS 26 and later, the app asks Apple for your age range if you use the US App Store, and elsewhere when Apple reports that the law requires it. Apple answers according to your Age Range for Apps setting; in some countries and regions Apple has to share the range, and you may not be able to turn that off. The check happens on your device; we do not keep the range or send it anywhere. On that device the app remembers which app version last asked (or tried to) and whether it is blocked because the shared range is under 18. That you confirmed you are 18 or older is remembered on the device and also saved with your settings, which sync through your own iCloud (see section 3). While the app is blocked you cannot open History; to remove what is stored, delete the app, and for the iCloud copy follow our <a href="support.html">Support</a> page.</p>
 
     <h2>7. Your rights</h2>
     <p>Our cloud proxy does not retain a copy of your request text, so there is no historical content stored at us to access, export, or delete; the rate-limit counters expire automatically within about 48 hours. In-app data can be deleted entry by entry in History or by uninstalling the app (for the iCloud copy, see section 3). To stop all cloud routing, turn off <em>Settings → AI &amp; Privacy → Vent / Feral via Cloud AI</em> and, in the Simplified Chinese app, <em>Roommate group on the cloud</em>.</p>
