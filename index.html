@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RoastMate AI — On-device AI for witty, safe self-expression</title>
-<meta name="description" content="RoastMate is a private-first AI creative writing tool for turning frustration into clever, safe expression. Most modes run on-device; Vent and Feral use an optional cloud proxy you can disable. iOS, iPadOS, macOS, watchOS.">
+<meta name="description" content="RoastMate is a private-first AI creative writing tool for turning frustration into clever, safe expression. Most modes run on-device; Vent and Feral use a cloud proxy only after you allow it. iOS, iPadOS, macOS.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -30,7 +30,7 @@
         with Apple's Foundation Models; Vent and Feral private drafts use an optional cloud
         proxy for stronger output. Describe a situation, pick a style, get a reply you'd actually send.
       </p>
-      <p class="platforms">iPhone · iPad · Mac · Apple Watch</p>
+      <p class="platforms">iPhone · iPad · Mac</p>
       <p class="cta-note"><a class="link" href="https://apps.apple.com/app/id6769317103" data-i18n="hero.cta">Download on the App Store →</a></p>
     </div>
   </section>
@@ -60,8 +60,7 @@
         <li><h3 data-i18n="feat.1.h">20+ writing styles</h3><p data-i18n="feat.1.p">Polite, Passive-Aggressive, Japanese Keigo, Literary, Stand-up, MBA Buzzword, Shakespearean, and more.</p></li>
         <li><h3 data-i18n="feat.2.h">Reply Helper</h3><p data-i18n="feat.2.p">Paste a message you received, get suggested replies that match your chosen tone.</p></li>
         <li><h3 data-i18n="feat.3.h">Argument Simulator (Pro)</h3><p data-i18n="feat.3.p">Rehearse a tough conversation. AI plays the other side so you walk in ready.</p></li>
-        <li><h3 data-i18n="feat.4.h">Apple Watch quick roast</h3><p data-i18n="feat.4.p">Vent on your wrist; hand off to iPhone when you want to read or share.</p></li>
-        <li><h3 data-i18n="feat.5.h">macOS menu bar</h3><p data-i18n="feat.5.p">One keyboard shortcut from any app — type, generate, copy.</p></li>
+        <li><h3 data-i18n="feat.5.h">macOS menu bar</h3><p data-i18n="feat.5.p">Open it from the menu bar — type, generate, copy.</p></li>
         <li><h3 data-i18n="feat.6.h">Share Extension</h3><p data-i18n="feat.6.p">Roast text from Mail, Messages, Safari — anywhere iOS shows the Share menu.</p></li>
       </ul>
     </div>
@@ -72,14 +71,15 @@
       <h2 data-i18n="priv.h2">Private by default.</h2>
       <p data-i18n="priv.p1">
         Calm, Sharp, Savage and the "Make it sendable" rewrite run entirely on your device
-        using Apple's Foundation Models framework — that text never leaves your iPhone, iPad,
-        Mac, or Apple Watch, and works in Airplane Mode.
+        using Apple's Foundation Models framework — that text never leaves your iPhone, iPad
+        or Mac, and works in Airplane Mode. This needs Apple Intelligence; without it, these modes
+        show labelled examples.
       </p>
       <p data-i18n="priv.p2">
-        Vent and Feral private drafts route through a developer-owned cloud proxy by default
-        (Apple's on-device model is too gentle for real venting). Our proxy doesn't keep a copy
-        of your text; you can switch Vent / Feral to local in
-        <strong>Settings → AI &amp; Privacy</strong>. No analytics SDK, no advertising IDs.
+        Vent and Feral private drafts go through our own cloud proxy to a third-party AI model,
+        and only after you allow it (Apple's on-device model is too gentle for real venting). Our
+        proxy doesn't keep a copy of your text. If you say no, nothing is sent and you see labelled
+        examples; you can change this in <strong>Settings → AI &amp; Privacy</strong>. No analytics SDK, no advertising IDs.
         Sign in with Apple is optional.
       </p>
       <p><a class="link" href="privacy.html" data-i18n="priv.link">Read the full privacy policy →</a></p>
@@ -90,7 +90,7 @@
     <div class="container">
       <h2 data-i18n="cta.h2">Available in</h2>
       <p>English · 简体中文 · 繁體中文 · 日本語</p>
-      <p class="cta-note" data-i18n="cta.note">Free tier: 5 generations per day. Pro: unlimited + all 20+ styles, $2.99/month or $19.99/year with a 7-day free trial.</p>
+      <p class="cta-note" data-i18n="cta.note">Free: 10 credits to start, plus 2 free generations a day in your first week. Pro: unlimited generations and all 20+ styles, $2.99/month, or $19.99/year with a 7-day free trial for new subscribers.</p>
     </div>
   </section>
 </main>
@@ -124,15 +124,14 @@
     "feat.1.h": "20+ 种文风", "feat.1.p": "高情商、阴阳怪气、日语敬语、文言文、脱口秀、MBA 黑话、莎士比亚体,等等。",
     "feat.2.h": "回复助手", "feat.2.p": "把收到的消息贴进来,按你选的语气给出建议回复。",
     "feat.3.h": "吵架模拟器(Pro)", "feat.3.p": "预演一场难搞的对话。AI 扮演对方,让你有备而来。",
-    "feat.4.h": "Apple Watch 快速开骂", "feat.4.p": "在手腕上发泄;想细看或分享时接力到 iPhone。",
-    "feat.5.h": "macOS 菜单栏", "feat.5.p": "任意 app 里一个快捷键 —— 输入、生成、复制。",
+    "feat.5.h": "macOS 菜单栏", "feat.5.p": "点菜单栏图标打开 —— 输入、生成、复制。",
     "feat.6.h": "共享扩展", "feat.6.p": "在邮件、信息、Safari —— 任何能调出共享菜单的地方开骂。",
     "priv.h2": "默认隐私优先。",
-    "priv.p1": "冷静、犀利、毒舌,以及「改成能发的」改写,全部在你的设备上、用 Apple 端侧大模型运行 —— 这些文字从不离开你的 iPhone、iPad、Mac 或 Apple Watch,飞行模式也能用。",
-    "priv.p2": "发泄和火力全开的私密草稿默认走开发者自有的云端代理(Apple 端侧模型对真正的发泄太温柔了)。我们的代理不保留你的文本副本;你可以在 <strong>设置 → AI 与隐私</strong> 里把发泄/火力全开切回本地。无分析 SDK、无广告标识符。登录 Apple 账户是可选的。",
+    "priv.p1": "冷静、犀利、毒舌,以及「改成能发的」改写,全部在你的设备上、用 Apple 端侧大模型运行 —— 这些文字从不离开你的 iPhone、iPad 或 Mac,飞行模式也能用。这需要设备支持 Apple 智能;不支持时,这些模式显示标明的范例。",
+    "priv.p2": "发泄和火力全开的私密草稿,只有在你同意之后,才会经我们自己的云端代理发给第三方 AI 模型(Apple 端侧模型对真正的发泄太温柔了)。我们的代理不保留你的文本副本。不同意就什么都不发送,只显示标明的范例;随时可以在 <strong>设置 → AI 与隐私</strong> 里更改。无分析 SDK、无广告标识符。登录 Apple 账户是可选的。",
     "priv.link": "阅读完整隐私政策 →",
     "cta.h2": "支持语言",
-    "cta.note": "免费版:每天 5 次生成。Pro:无限次 + 全部 20+ 文风,$2.99/月 或 $19.99/年,含 7 天免费试用。",
+    "cta.note": "免费版:开始就送 10 点,第一周每天再送 2 次。Pro:无限次生成 + 全部 20+ 文风,$2.99/月;或 $19.99/年,新订阅用户含 7 天免费试用。",
     "foot.copy": "© 2026 Yuhe Ye。默认端侧运行;发泄/火力全开可用可选云端代理。",
     "foot.contact": "联系"
   };
