@@ -35,10 +35,10 @@
     <h2>Frequently asked questions</h2>
 
     <h3>The generator suddenly stopped — what happened?</h3>
-    <p>The free tier starts with 10 credits, plus 2 free generations a day in the first week. When they run out, buy credits or upgrade to Pro for unlimited generations.</p>
+    <p>The free tier starts with 10 credits, plus 2 free generations a day in the first week. When they run out, buy credits or upgrade to Pro, which uses no credits. Vent and Feral have a daily limit on the cloud, also with Pro.</p>
 
     <h3>Does my text leave my device?</h3>
-    <p>It depends on the intensity. Calm, Sharp, Savage and the "Make it sendable" rewrite run entirely on your device via Apple's Foundation Models — that text never leaves the device and works in Airplane Mode. Vent and Feral private drafts use a developer-owned cloud proxy only after you allow it (Apple's on-device model won't produce real venting); the situation text plus an anonymous per-install device ID are sent for inference and our proxy keeps no copy. You can turn this off in <em>Settings → AI &amp; Privacy → Vent / Feral via Cloud AI</em>; Vent and Feral then show labelled examples. See our <a href="privacy.html">Privacy Policy</a> for the full data-flow.</p>
+    <p>It depends on the intensity. Composed, Sharp, Savage and the "Make it sendable" rewrite run entirely on your device via Apple's Foundation Models — that text never leaves the device and works in Airplane Mode. Vent and Feral private drafts use a developer-owned cloud proxy only after you allow it (Apple's on-device model won't produce real venting); the situation text plus an anonymous per-install device ID are sent for inference and our proxy keeps no copy. You can turn this off in <em>Settings → AI &amp; Privacy → Vent / Feral via Cloud AI</em>; Vent and Feral then show labelled examples. See our <a href="privacy.html">Privacy Policy</a> for the full data-flow.</p>
 
     <h3>The app says it is for adults 18 and over, but I am an adult.</h3>
     <p>The app shows that screen when the age range shared by your Apple Account is under 18. Apple keeps your last answer until you reset it: on iPhone or iPad go to <em>Settings → [your name] → Personal Information → Age Range for Apps → [the app] → Share Age Range Again</em>, on a Mac to <em>System Settings → Family → [your name] → Personal Information → Age Range for Apps → [the app] → Share Age Range Again</em>. If you corrected your birthdate, turn Age Range for Apps on again there first. Then tap "Check again" in the app. If it still does not work, email us.</p>
@@ -50,19 +50,19 @@
     <p>Apple handles refunds. Visit <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>, sign in with the Apple ID used for purchase, find the RoastMate Pro charge, and request a refund. We have no way to issue refunds on Apple's behalf.</p>
 
     <h3>I bought Pro on my iPhone — why isn't my Mac showing me as Pro?</h3>
-    <p>Make sure both devices are signed into the same Apple ID in App Store settings. Then on the device that's missing Pro, open RoastMate AI → Settings → Account → "Restore Purchases".</p>
+    <p>Make sure both devices are signed into the same Apple ID in App Store settings. Then on the device that's missing Pro, open RoastMate AI → Settings → Subscription → "Restore purchases".</p>
 
     <h3>I signed in with Apple. Where is my data stored?</h3>
-    <p>Sign in with Apple stores only a stable user ID in your device's Keychain (it doesn't share your real Apple ID with us). Whenever you're signed in to iCloud, your roast History and Settings sync automatically to your own iCloud private database — only accessible to your own Apple-ID-signed-in devices.</p>
+    <p>Sign in with Apple stores a stable user ID and, if you share them, your name and email in your device's Keychain. We do not receive any of them. Your roast History and Settings are stored on the device you use. They do not sync to your other devices, whether you sign in or not, and we have no copy. Earlier versions of this page said they sync through iCloud; they have not done so in any App Store version.</p>
 
     <h3>I want to delete everything.</h3>
-    <p>In the app, delete entries in <em>History</em>. To also wipe the iCloud copy: iPhone Settings → [Your Name] → iCloud → Manage Storage → RoastMate AI → Delete from iCloud. Uninstalling the app removes the on-device store.</p>
+    <p>In the app, delete entries in <em>History</em>. If you signed in with Apple, tap Sign Out in <em>Settings → Account</em> first; this removes your Apple user ID, name and email. Then delete the app: on iPhone and iPad this removes the on-device store. On a Mac, the data can stay in your Library folder. There is no synced iCloud copy to delete. If you back up your device, an earlier backup can still contain this data.</p>
 
     <h3>I'm a journalist / security researcher / parent — how do I verify the privacy claims?</h3>
-    <p>To verify the local-only path: open <em>Settings → AI &amp; Privacy</em> and turn off "Vent / Feral via Cloud AI", then enable Airplane Mode. On a device with Apple Intelligence, Calm, Sharp, Savage and the rewrite keep working, and Vent and Feral show labelled examples, confirming nothing is fetched from a server. If you allow Cloud AI, Vent and Feral send the situation text to our Cloudflare Worker; the Privacy Policy describes exactly what is sent and what is (not) retained. Email us at the address above for anything further.</p>
+    <p>To verify the local-only path: open <em>Settings → AI &amp; Privacy</em> and turn off "Vent / Feral via Cloud AI", then enable Airplane Mode. On a device with Apple Intelligence, Composed, Sharp, Savage and the rewrite keep working, and Vent and Feral show labelled examples, confirming nothing is fetched from a server. If you allow Cloud AI, Vent and Feral send the situation text to our Cloudflare Worker; the Privacy Policy describes exactly what is sent and what is (not) retained. Email us at the address above for anything further.</p>
 
     <h2>Known issues</h2>
-    <p>We'll list known issues here once we have public users. None at this time.</p>
+    <p>We list known issues here. None are listed right now.</p>
   </div>
 </main>
 

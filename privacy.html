@@ -21,30 +21,33 @@
 <main class="page">
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: December 25, 2026</p>
+    <p class="last-updated">Last updated: December 30, 2026</p>
 
     <h2>The short version</h2>
     <ul>
-      <li>On a device with Apple Intelligence, <strong>Calm, Sharp, Savage, the "Make it sendable" rewrite and the Argument Simulator</strong> run on your device using Apple's Foundation Models framework. That text never leaves your iPhone, iPad, or Mac. On a device without Apple Intelligence, these modes show labelled examples and send nothing.</li>
+      <li>On a device with Apple Intelligence, <strong>Composed, Sharp, Savage, the "Make it sendable" rewrite and the Argument Simulator</strong> run on your device using Apple's Foundation Models framework. That text never leaves your iPhone, iPad, or Mac. On a device without Apple Intelligence, Composed, Sharp and Savage show labelled examples, the Argument Simulator does not run, and nothing is sent. The rewrite shows a labelled example up to version 1.9.2 and is not offered from version 1.9.3.</li>
       <li><strong>Vent and Feral drafts use our cloud proxy only after you allow it.</strong> Then the situation text you type, the intensity, the style (its name and id), your UI locale, and an opaque per-install UUID go to our Cloudflare Worker, which builds a prompt and forwards it to a third-party LLM provider (OpenRouter). You can turn this off at any time in <em>Settings → AI &amp; Privacy → Vent / Feral via Cloud AI</em>; Vent and Feral then show labelled examples, because Apple's on-device model does not write them.</li>
       <li>In the Simplified Chinese app, the <strong>Roommate group</strong> works the same way, under its own permission (<em>Settings → AI &amp; Privacy → Roommate group on the cloud</em>).</li>
       <li>Our proxy does not store your text. It keeps short-lived counters to enforce daily limits (see 1a). Upstream LLM providers may retain requests temporarily under their own policies.</li>
-      <li>Sign in with Apple is <strong>optional</strong>. If you choose to sign in, your Apple User ID is stored in your device's Keychain.</li>
+      <li><strong>Your history stays on your device.</strong> It does not sync to your other devices, and we have no copy of it (see section 3).</li>
+      <li>Sign in with Apple is <strong>optional</strong>. If you choose to sign in, your Apple User ID and, if you share them, your name and email are stored in your device's Keychain.</li>
       <li>No analytics, no tracking, no advertising identifiers, no device fingerprinting. The optional usage summary in Settings is off by default and leaves your device only if you share it yourself.</li>
     </ul>
 
-    <h2>1. On-device generation (Calm / Sharp / Savage / Rewrite / Argument Simulator)</h2>
+    <h2>1. On-device generation (Composed / Sharp / Savage / Rewrite / Argument Simulator)</h2>
     <p>
       On a device with Apple Intelligence, the text you write for these modes is sent to Apple's
       Foundation Models framework, which runs the AI model on your device's CPU/GPU/Neural Engine.
       No part of that text is transmitted to RoastMate AI or to any third party. These paths work in Airplane Mode.
-      On a device without Apple Intelligence, or with it turned off, these modes show examples written
-      in advance and labelled as such; nothing you type is sent anywhere.
+      On a device without Apple Intelligence, or with it turned off, Composed, Sharp and
+      Savage show examples written in advance and labelled as such, and the Argument Simulator does not
+      run. The rewrite shows a labelled example up to version 1.9.2 and is not offered from version
+      1.9.3. Nothing you type is sent anywhere.
     </p>
     <p>
-      Generated responses are stored on your device in a SwiftData store, and — if you are signed in
-      to iCloud — mirrored to your own private iCloud database (see section 3). You can delete
-      entries from History at any time (if the app is blocked for age, see section 6).
+      Generated responses are stored on your device in a SwiftData store. They do not sync to your
+      other devices (see section 3). You can delete entries from History at any time (if the app is
+      blocked for age, see section 6).
     </p>
 
     <h2>1a. Cloud generation (Vent / Feral, Roommate group)</h2>
@@ -89,24 +92,25 @@
     <ul>
       <li>Apple provides us a stable, app-specific user identifier and, optionally, a name and email (real or relayed).</li>
       <li>We store the user identifier in your device's Keychain. We do not transmit it off the device.</li>
-      <li>The name you share is displayed in the app's Account screen and may be synced to your other Apple devices via iCloud. It is never shared with us.</li>
-      <li>You can sign out at any time from <em>Settings → Account → Sign Out</em>. Your local data and iCloud-synced data remain.</li>
+      <li>The name and email you share are stored in your device's Keychain and shown in the app's Account section. They do not sync to your other Apple devices. They are never shared with us.</li>
+      <li>You can sign out at any time from <em>Settings → Account → Sign Out</em>. Your history and settings stay on the device.</li>
     </ul>
 
-    <h2>3. iCloud sync</h2>
+    <h2>3. Your history stays on your device</h2>
     <p>
-      If you are signed in to iCloud, your history syncs across your devices through your own
-      private iCloud database (CloudKit container <code>iCloud.yyh.roastmate.app</code>). To be
-      explicit about what that covers, because the wording here used to be vaguer than it should
-      have been: it includes your roast history <strong>and your private Vent and Feral
-      drafts</strong>, along with threads, saved situations, settings, and credit-ledger entries.
+      The app stores your roast history <strong>and your private Vent and Feral drafts</strong>,
+      along with threads, settings and credits, on the device you use. None of it syncs to your
+      other devices. If you delete the app from your iPhone or iPad, this data is deleted with it,
+      and we cannot restore it because we have no copy. What the app sends to the cloud to write a
+      draft is described in 1a.
     </p>
     <p>
-      This is <strong>your</strong> iCloud storage, not ours. The sync uses Apple's infrastructure;
-      we do not operate, and cannot access, any server that holds this content, and none of it is
-      ever sent to us. There is no in-app switch for it — it follows your device's iCloud state.
-      Signing out of iCloud, or turning off iCloud Drive for RoastMate AI in
-      iOS Settings → [Your Name] → iCloud, stops it.
+      <strong>Correction:</strong> earlier versions of this page said, and some versions of the app
+      still say, that your history syncs through iCloud; it has not done so in any App Store version.
+    </p>
+    <p>
+      If you back up your device to iCloud or to a computer, that backup can include this data, as
+      with other apps. Your device makes the backup, not RoastMate AI, and we cannot read it.
     </p>
 
     <h2>4. App Store Connect "Privacy Nutrition Label"</h2>
@@ -121,14 +125,14 @@
     <p>We do <strong>not</strong> collect: location, financial info, health &amp; fitness, sensitive info, contacts, search history, browsing history, identifiers beyond those listed above, usage analytics, advertising IDs, or any content beyond the cloud requests you explicitly allow (which you can turn off).</p>
 
     <h2>5. Third parties</h2>
-    <p>RoastMate AI integrates no analytics SDK and no advertising SDK. For the cloud paths (Vent / Feral and, in the Simplified Chinese app, the Roommate group), the request is proxied through Cloudflare (our Worker host) and forwarded to a third-party LLM inference provider (currently OpenRouter, which passes it to a hosting provider for the selected model). The Worker's operational logs, which contain no text and no identifiers (see 1a), go to Datadog. Apple's iCloud (CloudKit) is used automatically whenever you are signed in to iCloud, to sync your data to your own private iCloud database (see section 3). No other third parties are involved.</p>
+    <p>RoastMate AI integrates no analytics SDK and no advertising SDK. For the cloud paths (Vent / Feral and, in the Simplified Chinese app, the Roommate group), the request is proxied through Cloudflare (our Worker host) and forwarded to a third-party LLM inference provider (currently OpenRouter, which passes it to a hosting provider for the selected model). The Worker's operational logs, which contain no text and no identifiers (see 1a), go to Datadog. Up to version 1.9.2 the app may contact Apple's iCloud (CloudKit) when your device is signed in to it, but your history, settings and credits are not saved or synced there (see section 3). When the app opens, it downloads a small settings file from our website, which is hosted on GitHub Pages. The app puts no data about you in that request, but GitHub can see your IP address, as with any website. No other third parties are involved.</p>
 
     <h2>6. Children</h2>
     <p>RoastMate AI is rated 18+ for mature humor and sarcasm. It is not intended for anyone under 18.</p>
-    <p><strong>Age range.</strong> From version 1.9.2, on iOS 26, iPadOS 26 or macOS 26 and later, the app asks Apple for your age range if you use the US App Store, and elsewhere when Apple reports that the law requires it. Apple answers according to your Age Range for Apps setting; in some countries and regions Apple has to share the range, and you may not be able to turn that off. The check happens on your device; we do not keep the range or send it anywhere. On that device the app remembers which app version last asked (or tried to) and whether it is blocked because the shared range is under 18. That you confirmed you are 18 or older is remembered on the device and also saved with your settings, which sync through your own iCloud (see section 3). While the app is blocked you cannot open History; to remove what is stored, delete the app, and for the iCloud copy follow our <a href="support.html">Support</a> page.</p>
+    <p><strong>Age range.</strong> From version 1.9.2, on iOS 26, iPadOS 26 or macOS 26 and later, the app asks Apple for your age range if you use the US App Store, and elsewhere when Apple reports that the law requires it. Apple answers according to your Age Range for Apps setting; in some countries and regions Apple has to share the range, and you may not be able to turn that off. The check happens on your device; we do not keep the range or send it anywhere. On that device the app remembers which app version last asked (or tried to) and whether it is blocked because the shared range is under 18. That you confirmed you are 18 or older is remembered on the device and also saved with your settings, which do not sync (see section 3). While the app is blocked you cannot open History; on iPhone or iPad, delete the app to remove what is stored. On a Mac, the data can stay in your Library folder after you delete the app.</p>
 
     <h2>7. Your rights</h2>
-    <p>Our cloud proxy does not retain a copy of your request text, so there is no historical content stored at us to access, export, or delete; the rate-limit counters expire automatically within about 48 hours. In-app data can be deleted entry by entry in History or by uninstalling the app (for the iCloud copy, see section 3). To stop all cloud routing, turn off <em>Settings → AI &amp; Privacy → Vent / Feral via Cloud AI</em> and, in the Simplified Chinese app, <em>Roommate group on the cloud</em>.</p>
+    <p>Our cloud proxy does not retain a copy of your request text, so there is no historical content stored at us to access, export, or delete; the rate-limit counters expire automatically within about 48 hours. In-app data can be deleted entry by entry in History, or by deleting the app from your iPhone or iPad. Saved Roommate group chats have no delete button; they go when you delete the app. On a Mac, the data can stay in your Library folder after you delete the app. There is no synced copy to delete; an earlier backup of your device can still contain this data (see section 3). To stop all cloud routing, turn off <em>Settings → AI &amp; Privacy → Vent / Feral via Cloud AI</em> and, in the Simplified Chinese app, <em>Roommate group on the cloud</em>.</p>
 
     <h2>8. Changes</h2>
     <p>If we change this policy, we'll update the "Last updated" date above and revise the in-app About screen accordingly.</p>
